@@ -1,0 +1,1 @@
+{"name":"new-year-2027","version":"1.0.0","scripts":{"start":"node backend/server.js"},"engines":{"node":">=16"}}

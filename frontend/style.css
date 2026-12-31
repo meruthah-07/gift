@@ -1,0 +1,3 @@
+*{box-sizing:border-box;margin:0}html,body{height:100%;background:#03040c;font-family:system-ui,sans-serif;color:#fff}
+#stage{position:relative;height:100%;width:100%;height:100dvh;overflow:hidden}canvas{width:100%;height:100%;display:block}
+#start{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:16px 26px;font-size:18px;border-radius:40px;border:0;background:#ffc86a;color:#1a1000;font-weight:700;cursor:pointer}
